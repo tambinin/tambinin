@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi there, I'm Kanto 👋
 
-<!--
-**tambinin/tambinin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+- 🎓 Currently studying at **42 Antananarivo**
+- 💻 Passionate about System Programming and Network Development
+- 🌟 Main focus: C/C++, Unix Systems, Network Programming
+- 📫 Reach me: kantoambinintsoavolamanana@gmail.com
 
-Here are some ideas to get you started:
+## 🛠️ Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### System Programming
+- [minishell](link-to-repo) - Shell implementation in C
+  - Command execution, pipes, redirections
+  - Signal handling and process management
+
+- [ft_irc](link-to-repo) - IRC Server in C++
+  - Command handler implementation
+  - Multi-client support
+
+- [minitalk](link-to-repo) - IPC with signals
+  - Client-server communication
+  - Reliable message transmission
+
+### Graphics & Infrastructure
+- [miniRT](link-to-repo) - Ray tracer in C
+  - 3D scene rendering
+  - Basic lighting system
+
+- [inception](link-to-repo) - Docker infrastructure
+  - Multi-service setup
+  - Container orchestration
+
+## 💻 Tech Stack
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=tambinin&show_icons=true&theme=radical)
+
+
+## 🎯 Current Focus
+- 🔄 Deepening my knowledge in system programming
+- 🌐 Network programming and protocols
+- 🛠 Software architecture and design patterns
+
+## 📫 Connect with Me
+- GitHub: [@tambinin](https://github.com/tambinin)
+- Email: kantoambinintsoavolamanana@gmail.com
+
+---
+⭐️ From [tambinin](https://github.com/tambinin)
