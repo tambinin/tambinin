@@ -17,7 +17,7 @@
   - Command handler implementation
   - Multi-client support
 
-- [minitalk](link-to-repo) - IPC with signals
+- [minitalk](https://github.com/tambinin/minitalk) - IPC with signals
   - Client-server communication
   - Reliable message transmission
 
