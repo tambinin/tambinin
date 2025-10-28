@@ -9,11 +9,11 @@
 ## 🛠️ Featured Projects
 
 ### System Programming
-- [minishell](link-to-repo) - Shell implementation in C
+- [minishell](https://github.com/tambinin/minishell) - Shell implementation in C
   - Command execution, pipes, redirections
   - Signal handling and process management
 
-- [ft_irc](link-to-repo) - IRC Server in C++
+- [ft_irc](https://github.com/tambinin/ft_irc) - IRC Server in C++
   - Command handler implementation
   - Multi-client support
 
@@ -22,11 +22,11 @@
   - Reliable message transmission
 
 ### Graphics & Infrastructure
-- [miniRT](link-to-repo) - Ray tracer in C
+- [miniRT](https://github.com/tambinin/miniRT) - Ray tracer in C
   - 3D scene rendering
   - Basic lighting system
 
-- [inception](link-to-repo) - Docker infrastructure
+- [inception](https://github.com/tambinin/Inception) - Docker infrastructure
   - Multi-service setup
   - Container orchestration
 
