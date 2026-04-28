@@ -30,6 +30,13 @@
   - Multi-service setup
   - Container orchestration
 
+### Full-Stack Web Development
+- [ft_transcendence](https://github.com/tambinin/ft_transcendence) - Full-stack web application with real-time multiplayer Pong
+  - Real-time multiplayer Pong game using WebSockets
+  - User authentication (OAuth2 / JWT)
+  - Live chat system and friend management
+  - Tournament management and matchmaking
+
 ## 💻 Tech Stack
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
