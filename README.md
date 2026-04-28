@@ -8,6 +8,11 @@
 
 ## 🛠️ Featured Projects
 
+### App web
+- [ft_transcendence](https://github.com/tambinin/ft_transcendence_cookshare.me) - Plateforme social d'un application web de partage de recette en temps réel
+  - Sécurisation via ModSecurity (WAF) sur règles OWASP CRS — protection SQL, XSS, CSRF.
+  - Intégration HashiCorp Vault — gestion centralisée des secrets, automatisation des déploiements.
+
 ### System Programming
 - [minishell](https://github.com/tambinin/minishell) - Shell implementation in C
   - Command execution, pipes, redirections
